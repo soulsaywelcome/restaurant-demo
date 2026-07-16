@@ -1,51 +1,334 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 <head>
-<title>Restaurant Lumière</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<style>
-body {
-font-family: Arial;
-margin: 0;
-background: #111;
-color: white;
-text-align: center;
-}
+<title>Maison Étoile | Restaurant Gastronomique Paris</title>
 
-header {
-padding: 80px 20px;
-}
+<link rel="stylesheet" href="style.css">
 
-h1 {
-font-size: 50px;
-}
-
-button {
-background: white;
-color: black;
-padding: 15px 30px;
-border-radius: 30px;
-border: none;
-}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
 
 </head>
 
 <body>
 
+
 <header>
 
-<h1>Restaurant Lumière</h1>
+<div class="logo">
+Maison Étoile
+</div>
 
-<p>
-Une expérience gastronomique unique au cœur de Paris.
-</p>
 
-<button>
-Réserver une table
+<nav id="nav">
+
+<a href="#accueil">Accueil</a>
+<a href="#restaurant">Restaurant</a>
+<a href="#menu">Menu</a>
+<a href="#galerie">Galerie</a>
+<a href="#avis">Avis</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+
+<button class="menu-btn" onclick="toggleMenu()">
+☰
 </button>
 
 </header>
+
+
+
+<section class="hero" id="accueil">
+
+<div class="hero-content">
+
+<h1>
+L'art de la gastronomie française
+</h1>
+
+<p>
+Une expérience culinaire d'exception au cœur de Paris.
+</p>
+
+
+<a class="btn" href="#contact">
+Réserver une table
+</a>
+
+
+</div>
+
+</section>
+
+
+
+<section id="restaurant" class="section">
+
+
+<h2>
+Notre Maison
+</h2>
+
+
+<div class="two-columns">
+
+<div>
+
+<p>
+Maison Étoile célèbre la cuisine française contemporaine.
+Notre chef imagine des créations inspirées des saisons,
+entre tradition parisienne et innovation gastronomique.
+</p>
+
+<p>
+Chaque assiette raconte une histoire, accompagnée
+d'une sélection de vins prestigieux.
+</p>
+
+</div>
+
+
+<img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0">
+
+</div>
+
+</section>
+
+
+
+
+
+<section id="menu" class="section dark">
+
+
+<h2>
+Menu Gastronomique
+</h2>
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<h3>
+Amuse-Bouche
+</h3>
+
+<p>
+Création du chef selon l'inspiration du jour
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+Entrée
+</h3>
+
+<p>
+Saint-Jacques, agrumes, émulsion légère
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+Plat
+</h3>
+
+<p>
+Filet de bœuf français, légumes oubliés
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+Dessert
+</h3>
+
+<p>
+Chocolat noir, noisette, caramel
+</p>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section id="galerie" class="section">
+
+
+<h2>
+Galerie
+</h2>
+
+
+<div class="gallery">
+
+
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4">
+
+<img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f">
+
+<img src="https://images.unsplash.com/photo-1544148103-0773bf10d330">
+
+<img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0">
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section id="avis" class="section dark">
+
+
+<h2>
+Avis clients
+</h2>
+
+
+<div class="reviews">
+
+
+<div>
+⭐⭐⭐⭐⭐
+<p>
+"Une expérience incroyable. Le meilleur dîner parisien."
+</p>
+<strong>Claire M.</strong>
+</div>
+
+
+<div>
+⭐⭐⭐⭐⭐
+<p>
+"Service parfait et cuisine exceptionnelle."
+</p>
+<strong>Thomas R.</strong>
+</div>
+
+
+<div>
+⭐⭐⭐⭐⭐
+<p>
+"Un lieu magnifique, digne d'un grand restaurant."
+</p>
+<strong>Julie P.</strong>
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section class="section location">
+
+
+<h2>
+Nous trouver
+</h2>
+
+
+<p>
+12 Avenue des Champs-Élysées,
+75008 Paris
+</p>
+
+
+<iframe
+src="https://maps.google.com/maps?q=Paris&t=&z=13&ie=UTF8&iwloc=&output=embed">
+</iframe>
+
+
+</section>
+
+
+
+
+
+<section id="contact" class="section contact">
+
+
+<h2>
+Réservation
+</h2>
+
+
+<form>
+
+
+<input type="text" placeholder="Nom">
+
+
+<input type="email" placeholder="Email">
+
+
+<input type="date">
+
+
+<input type="number" placeholder="Nombre de personnes">
+
+
+<textarea placeholder="Message"></textarea>
+
+
+<button class="btn">
+Envoyer
+</button>
+
+
+</form>
+
+
+</section>
+
+
+
+
+
+<footer>
+
+<p>
+© 2026 Maison Étoile - Restaurant Gastronomique Paris
+</p>
+
+</footer>
+
+
+
+<script src="script.js"></script>
 
 </body>
 </html>
